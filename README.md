@@ -1,14 +1,30 @@
-On Windows Command Prompt (cmd.exe), the wget utility is not installed by default. You can download the file using native Windows commands or alternative tools:
+# Agent Monitoring
 
-Option 1: Use PowerShell via Command Prompt
-Run curl.exe (which is included in Windows 10/11) to download the file directly:
+A computer vision-based monitoring system powered by YOLOX object detection to track and analyze agent activity in real time.
 
-DOS
-curl -L -o yolox_s.onnx https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx
-Option 2: Use PowerShell Directly
-If you switch to a PowerShell prompt, run:
+## 📌 Features
 
-PowerShell
-Invoke-WebRequest -Uri "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx" -OutFile "yolox_s.onnx"
-Option 3: Download via Browser
-Paste the link [https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx](https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx) into your browser address bar and move the downloaded yolox_s.onnx file into your C:\Users\chand\Desktop\projects\agent-monitoring folder.
+* **Real-time Detection:** Powered by the lightweight and efficient YOLOX-S ONNX model.
+* **Agent Tracking:** Monitor agent presence, movement, or specific behaviors.
+* **High Performance:** ONNX Runtime integration for fast inference on CPU/GPU.
+
+---
+
+## 🛠️ Prerequisites
+
+* **OS:** Windows 10/11, Linux, or macOS
+* **Python:** 3.8 or higher
+* **Git**
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone [https://github.com/your-username/agent-monitoring.git](https://github.com/your-username/agent-monitoring.git)
+cd agent-monitoring
+```
+```bash
+curl -L -o yolox_s.onnx [https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx](https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx)
