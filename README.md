@@ -26,5 +26,10 @@ A computer vision-based monitoring system powered by YOLOX object detection to t
 git clone [https://github.com/your-username/agent-monitoring.git](https://github.com/your-username/agent-monitoring.git)
 cd agent-monitoring
 ```
+### 1. download model
+Download the pre-trained yolox_s.onnx model directly into your project root directory.
+
+Using Windows Command Prompt (cmd):
 ```bash
 curl -L -o yolox_s.onnx [https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx](https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx)
+```
