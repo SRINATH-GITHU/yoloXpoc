@@ -1,0 +1,104 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.Here is a production-ready `.gitignore` file tailored for Python, machine learning models, OpenCV/YOLO development, virtual environments, and common OS/editor clutter.
+
+```gitignore
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Machine Learning Models & Weights
+# Ignore large model files and custom trained weights
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.weights
+*.h5
+*.bin
+*.pth
+# Uncomment below if you want to track a specific baseline model, e.g., !yolo11n.pt
+
+# Datasets & Training Logs
+# Ignore raw datasets, images, and training output folders
+dataset/
+datasets/
+data/
+runs/
+wandb/
+*.log
+
+# IDE & Editor Specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Output videos / annotated streams
+*.mp4
+*.avi
+*.mov
+output/

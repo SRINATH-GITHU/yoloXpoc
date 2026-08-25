@@ -1,0 +1,6 @@
+opencv-python 
+numpy 
+onnxruntime 
+plyer
+win10toast
+pywin32pywin32
